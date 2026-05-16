@@ -1,0 +1,22 @@
+{
+  "name": "seedance-ai/seedance-ai-video",
+  "description": "Seedance 2.0 AI Video - Free online AI video generator. Create cinematic videos from text prompts and images with native audio sync.",
+  "type": "library",
+  "homepage": "https://seedance2aivideo.app/",
+  "keywords": ["ai", "video", "generator", "text-to-video", "image-to-video", "ai-video"],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Ethan",
+      "email": "qiaoc7683@outlook.com",
+      "homepage": "https://seedance2aivideo.app/"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "support": {
+    "source": "https://github.com/chengai1106/seedance-ai-video-php",
+    "issues": "https://github.com/chengai1106/seedance-ai-video-php/issues"
+  }
+}
